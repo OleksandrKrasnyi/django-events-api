@@ -1,0 +1,47 @@
+# Git
+.git
+.gitignore
+
+# Python
+__pycache__
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv
+venv
+ENV
+env
+
+# IDE
+.idea
+.vscode
+*.swp
+*.swo
+
+# Django
+*.log
+local_settings.py
+db.sqlite3
+staticfiles/
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
+
+# Documentation
+*.md
+!README.md
+
+# Docker
+Dockerfile
+compose*.yml
+.docker
+
+# Misc
+.env
+.env.*
+!.env.example
+*.pdf
